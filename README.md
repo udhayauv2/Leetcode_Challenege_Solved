@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0238-product-of-array-except-self) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0455-assign-cookies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0560-subarray-sum-equals-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0055-jump-game) |
+| [0455-assign-cookies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Stack
 |  |
@@ -185,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0217-contains-duplicate) |
+| [0455-assign-cookies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Linked List
@@ -261,4 +265,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1352-product-of-the-last-k-numbers) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
