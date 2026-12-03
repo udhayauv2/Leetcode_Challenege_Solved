@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0196-delete-duplicate-emails](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0511-game-play-analysis-i) |
 | [0550-game-play-analysis-iv](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0550-game-play-analysis-iv) |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0577-employee-bonus](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0577-employee-bonus) |
 | [0620-not-boring-movies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0620-not-boring-movies) |
 | [1527-patients-with-a-condition](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1527-patients-with-a-condition) |
