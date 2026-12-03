@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0301-remove-invalid-parentheses) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0994-rotting-oranges](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0994-rotting-oranges) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1559-detect-cycles-in-2d-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -219,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0994-rotting-oranges](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0994-rotting-oranges) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1559-detect-cycles-in-2d-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Interactive
 |  |
@@ -245,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1559-detect-cycles-in-2d-grid](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1559-detect-cycles-in-2d-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Sliding Window
 |  |
