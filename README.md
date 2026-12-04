@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/2409-count-days-spent-together) |
 | [3136-valid-word](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/3136-valid-word) |
 | [3498-reverse-degree-of-a-string](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/3884-first-matching-character-from-both-ends) |
 ## Two Pointers
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
