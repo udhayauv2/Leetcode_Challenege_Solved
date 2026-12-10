@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0238-product-of-array-except-self) |
+| [0349-intersection-of-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0349-intersection-of-two-arrays) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0496-next-greater-element-i) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0141-linked-list-cycle) |
 | [0344-reverse-string](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/3884-first-matching-character-from-both-ends) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0219-contains-duplicate-ii) |
 | [0290-word-pattern](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0290-word-pattern) |
+| [0349-intersection-of-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0560-subarray-sum-equals-k) |
 | [1357-apply-discount-every-n-orders](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1357-apply-discount-every-n-orders) |
@@ -214,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -235,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0035-search-insert-position) |
+| [0349-intersection-of-two-arrays](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0374-guess-number-higher-or-lower) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/udhayauv2/Leetcode_Challenege_Solved/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
